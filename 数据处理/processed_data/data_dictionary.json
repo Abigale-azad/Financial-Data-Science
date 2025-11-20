@@ -1,0 +1,38 @@
+{
+  "consumption_growth": {
+    "description": "人均消费增长率",
+    "calculation": "Δconsumption_pc / consumption_pc",
+    "usage": "GMM估计核心变量",
+    "unit": "小数形式"
+  },
+  "real_stock_return": {
+    "description": "实际股票收益",
+    "calculation": "(1 + CRSP_SPvw) / (1 + infl_final) - 1",
+    "usage": "GMM/HJ距离核心变量",
+    "unit": "小数形式"
+  },
+  "equity_premium": {
+    "description": "名义股权溢价",
+    "calculation": "CRSP_SPvw - Rfree",
+    "usage": "GMM估计核心变量",
+    "unit": "小数形式"
+  },
+  "SMB": {
+    "description": "规模因子（小盘-大盘）",
+    "calculation": "Fama-French三因子",
+    "usage": "HJ距离估计",
+    "unit": "小数形式"
+  },
+  "HML": {
+    "description": "价值因子（价值-成长）",
+    "calculation": "Fama-French三因子",
+    "usage": "HJ距离估计",
+    "unit": "小数形式"
+  },
+  "MOM": {
+    "description": "动量因子",
+    "calculation": "Carhart四因子扩展",
+    "usage": "HJ距离估计",
+    "unit": "小数形式"
+  }
+}
